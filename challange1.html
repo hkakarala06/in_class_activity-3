@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Challenge 1: Animating the Answer</title>
+    <style>
+        /* Step 12: Transition property for #question */
+        #question {
+            font-size: 40px;
+            display: inline-block;
+            transition: transform 0.6s ease-in-out; [cite: 12]
+        }
+
+        /* Step 13: Shrink by 0.9 on hover */
+        #question:hover {
+            transform: scale(0.9); [cite: 13]
+        }
+
+        /* Step 10 & 11: Animation settings for the answer */
+        #answer {
+            font-size: 40px;
+            display: inline-block;
+            animation: moveFraction 2s forwards; [cite: 10, 11]
+            animation-delay: 1s; [cite: 10]
+        }
+
+        /* Step 6-9: The Animation Keyframes */
+        @keyframes moveFraction {
+            0% {
+                color: yellow; [cite: 7]
+                transform: translate(-355px, 60px); [cite: 7]
+            }
+            50% {
+                transform: translate(0px, 60px); [cite: 8]
+            }
+            100% {
+                color: red; [cite: 9]
+                transform: translate(0px, 0px); [cite: 9]
+            }
+        }
+    </style>
+</head>
+<body>
+    <span id="question">Question: 1/4 + 1/2 = </span>
+    <span id="answer">3/4</span>
+</body>
+</html>

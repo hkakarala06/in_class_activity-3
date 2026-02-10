@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Challenge 2: I Heart NY</title>
+    <style>
+        /* Step 61: Background for the container */
+        .container {
+            position: relative; 
+            background-color: #f0f0f0; 
+            padding: 40px;
+            display: inline-block;
+        }
+
+        /* Step 23, 55-60: T-shirt Image design */
+        img {
+            position: relative;
+            left: 10px; /* Moves 10px to the right */
+            border: 5px solid black; /* Black border */
+            padding: 20px; /* Space between border and image */
+            margin: 15px; /* Space around the image */
+            box-shadow: 10px 10px 25px rgba(0,0,0,0.3); /* Shadow effect */
+            width: 400px; /* Adjust size to fit your screen */
+        }
+
+        .words {
+            font-family: impact;
+            font-size: 60px;
+        }
+
+        /* Step 24: Positioning the logo layers on the shirt */
+        .first {
+            position: absolute;
+            top: 130px; /* Adjust these if the text isn't centered */
+            left: 190px;
+            z-index: 2;
+        }
+
+        .heart {
+            position: absolute;
+            color: red;
+            font-size: 80px;
+            top: 115px;
+            left: 230px;
+            z-index: 2;
+        }
+
+        .last {
+            position: absolute;
+            top: 195px;
+            left: 190px;
+            z-index: 2;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <span class="first words">I</span>
+        <span class="heart">&hearts;</span>
+        <span class="last words">NY</span>
+        
+        <div>
+            <img src="tshirt.jpg" alt="White t-shirt">
+        </div>
+    </div>
+</body>
+</html>
